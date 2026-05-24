@@ -1,0 +1,6 @@
+name: commands-log
+version: '${version}'
+main: dev.ryk.main
+authors: [ryk_cool]
+description: Logs commands that are run.
+website: duckcraft.top
